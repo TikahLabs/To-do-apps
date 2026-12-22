@@ -1,0 +1,172 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FAEBD7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Add Task Form */
+#todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#todo-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#todo-input:focus {
+    outline: none;
+    border-color: #6c63ff;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+#submit-btn {
+    background-color: #6c63ff;
+    color: white;
+}
+
+#submit-btn:hover {
+    background-color: #554bd8;
+}
+
+/* Task Summary */
+.task-summary {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background-color: #eee;
+    color: #555;
+}
+
+.filter-btn.active {
+    background-color: #6c63ff;
+    color: white;
+}
+
+/* Task List */
+#todo-list {
+    list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.todo-item span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #333;
+}
+
+.todo-item.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.todo-item input[type="checkbox"] {
+    cursor: pointer;
+    width: 17px;
+    height: 17px;
+}
+
+.edit-btn {
+    background-color: #e8e6ff;
+    color: #554bd8;
+}
+
+.delete-btn {
+    background-color: #ffe5e5;
+    color: #e04444;
+}
+
+#empty-message {
+    text-align: center;
+    color: #aaa;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .todo-item {
+        flex-wrap: wrap;
+    }
+
+    .task-summary {
+        font-size: 12px;
+    }
+
+    .filters button {
+        flex: 1;
+        padding: 9px 5px;
+    }
+}
